@@ -1,0 +1,65 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fff8f0;
+    color: #333;
+}
+
+header {
+    background-color: #a83232;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+main {
+    width: 85%;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #a83232;
+}
+
+/* Flexbox Container */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Food Items */
+.food {
+    background-color: #ffe0c2;
+    width: 80%;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid #e5a477;
+}
+
+.food h3 {
+    color: #a83232;
+}
+
+.food:hover {
+    background-color: #ffc999;
+}
+
+footer {
+    background-color: #a83232;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

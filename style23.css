@@ -1,0 +1,127 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #c2185b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: #880e4f;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd6e7;
+}
+
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 25px;
+    width: 85%;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #c2185b;
+    margin-bottom: 12px;
+}
+
+.welcome {
+    text-align: center;
+    background-color: #fce4ec;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #c2185b;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.course-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.course {
+    flex: 1;
+    min-width: 180px;
+    background-color: #fce4ec;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #c2185b;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #880e4f;
+}
+
+a:focus, button:focus, input:focus, textarea:focus {
+    outline: 3px solid #ff80ab;
+    outline-offset: 3px;
+}
+
+footer {
+    background-color: #880e4f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+
+    section {
+        width: 95%;
+    }
+
+    .course-container {
+        flex-direction: column;
+    }
+}

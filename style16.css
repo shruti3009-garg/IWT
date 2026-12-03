@@ -1,0 +1,69 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    text-align: center;
+}
+
+header {
+    background-color: #283593;
+    color: white;
+    padding: 20px;
+}
+
+.heading::before {
+    content: "★ ";
+    color: orange;
+}
+
+.heading::after {
+    content: " ★";
+    color: orange;
+}
+
+p::first-letter {
+    font-size: 30px;
+    color: blue;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Pseudo-class */
+button:hover {
+    background-color: green;
+}
+
+input:focus {
+    border: 2px solid blue;
+    outline: none;
+}
+
+a:hover {
+    color: red;
+}
+
+li:first-child {
+    color: red;
+}
+
+li:last-child {
+    color: green;
+}
+
+li:nth-child(2) {
+    color: blue;
+}
+
+li::marker {
+    color: orange;
+}
+
+li {
+    margin: 10px;
+}

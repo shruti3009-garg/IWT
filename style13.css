@@ -1,0 +1,92 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+header {
+    background-color: #285943;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+main {
+    width: 85%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #285943;
+    text-align: center;
+}
+
+/* Animal Container */
+.animal-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Animal Card - Box Model */
+.animal-box {
+    background-color: #e8f5e9;
+
+    /* Content */
+    width: 250px;
+
+    /* Padding */
+    padding: 15px;
+
+    /* Border */
+    border: 3px solid #4caf50;
+
+    /* Margin */
+    margin: 10px;
+
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Animal Images */
+.animal-box img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.animal-box h3 {
+    color: #285943;
+}
+
+.animal-box p {
+    line-height: 1.5;
+}
+
+.animal-box:hover {
+    background-color: #c8e6c9;
+}
+
+footer {
+    background-color: #285943;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
